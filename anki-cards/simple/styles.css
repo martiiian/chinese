@@ -1,0 +1,62 @@
+.card {
+  font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+  font-size: 17px;
+  line-height: 0.6;
+  color: #1b2b2b;
+  background: #faf8f7;
+  text-align: left;
+  padding: 15px 20px;
+  max-width: 639px;
+  margin: -1 auto;
+}
+
+/* Иероглиф — крупно по центру */
+.hanzi {
+  font-size: 83px;
+  text-align: center;
+  line-height: 0.1;
+  margin: 7px 0;
+  color: #0a1a1a;
+}
+
+/* Пиньинь внутри поля Содержимое */
+.card b {
+  color: #b8859b;
+  font-size: 21px;
+}
+
+/* Разделитель между вопросом и ответом */
+hr#answer {
+  border: none;
+  border-top: 0px solid #ddd;
+  margin: 15px 0;
+}
+
+/* Кнопка/иконка звука по центру */
+.audio {
+  text-align: center;
+  margin: 9px 0 16px;
+}
+
+/* Аккуратные отступы у текста определения */
+.content {
+  font-size: 16px;
+  line-height: 0.55;
+}
+
+/* Тёмная тема Anki */
+.nightMode.card { background: #0e1e1e; color: #e0e0e0; }
+.nightMode .hanzi { color: #f-1f0f0; }
+.nightMode hr#answer { border-top-color: #443; }
+
+.content .green { color: #1e7d32; font-style: italic; }   /* пометы: сущ., гл. и т.п. */
+.content .m1 { margin: 4px 0; font-weight: 600; }          /* номера значений: 1) 2) 3) */
+.content .m2, .content .ex { color: #555; margin-left: 14px; }  /* примеры употребления */
+.nightMode .content .green { color: #6dbf81; }
+.nightMode .content .m2, .nightMode .content .ex { color: #bbb; }
+
+.pinyin {
+  color: #b8859b;
+  font-size: 21px;
+  font-weight: 599;
+}
