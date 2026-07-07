@@ -1,0 +1,177 @@
+.card {
+    font-family: "Segoe UI", Arial, "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    font-size: 20px;
+    text-align: center;
+    color: #2c2c2c;
+    background-color: #fafafa;
+    padding: 24px;
+    line-height: 1.7;
+}
+
+.task {
+    font-size: 22px;
+    color: #6b6b6b;
+    margin-bottom: 14px;
+}
+
+.cloze-text {
+    font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", "Heiti SC", sans-serif;
+    font-size: 30px;
+    color: #2c2c2c;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.cloze-text u,
+.blank {
+    text-decoration: none;
+    border-bottom: 3px solid #2b6cb0;
+    padding: 0 6px;
+}
+
+#typeans {
+    font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", "Heiti SC", sans-serif;
+    border: none;
+    border-bottom: 2px solid #2b6cb0;
+    background: transparent;
+    font-size: 26px;
+    text-align: center;
+    color: #2c2c2c;
+    padding: 4px 12px;
+    min-width: 120px;
+    outline: none;
+    margin-top: 6px;
+}
+
+.typeGood,
+.typeBad,
+.typeMissed {
+    animation: reveal 0.35s ease-out;
+}
+
+@keyframes reveal {
+    from { opacity: 0; transform: translateY(-4px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.typeGood {
+    background-color: #d4f7d4;
+    color: #1a7a1a;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 26px;
+    font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+.typeBad {
+    background-color: #f7d4d4;
+    color: #b30000;
+    text-decoration: line-through;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 26px;
+    font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+.typeMissed {
+    background-color: #fff3cd;
+    color: #7a5c00;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 26px;
+    font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+}
+
+.extra-back {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    color: #444;
+    text-align: left;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-top: 20px;
+    animation: fadeIn 0.4s ease-out 0.1s both;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* ===================================================== */
+/* Тёмная тема — desktop Anki / AnkiDroid: .night_mode    */
+/* AnkiMobile: .nightMode                                  */
+/* ===================================================== */
+
+.night_mode.card,
+.nightMode.card {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+
+.night_mode .task,
+.nightMode .task {
+    color: #9a9a9a;
+}
+
+.night_mode .cloze-text,
+.nightMode .cloze-text {
+    color: #f5f5f5;
+}
+
+.night_mode .cloze-text u,
+.night_mode .blank,
+.nightMode .cloze-text u,
+.nightMode .blank {
+    border-bottom-color: #7cb3ff;
+}
+
+.night_mode #typeans,
+.nightMode #typeans {
+    border-bottom-color: #7cb3ff;
+    color: #f5f5f5;
+}
+
+.night_mode .typeGood,
+.nightMode .typeGood {
+    background-color: #234d23;
+    color: #a8e6a8;
+}
+
+.night_mode .typeBad,
+.nightMode .typeBad {
+    background-color: #4d2323;
+    color: #f0a8a8;
+}
+
+.night_mode .typeMissed,
+.nightMode .typeMissed {
+    background-color: #4d4423;
+    color: #f0dca8;
+}
+
+/* ExtraBack — приглушённый, без белого пятна на тёмном фоне */
+.night_mode .extra-back,
+.nightMode .extra-back {
+    background-color: #262626;
+    color: #999999;
+    border-top: 1px solid #333333;
+    border-radius: 0;
+    padding: 14px 4px 4px;
+}
+
+/* Фолбэк на случай, если ни один класс не подхватился (редкие клиенты) */
+@media (prefers-color-scheme: dark) {
+    .card:not(.night_mode):not(.nightMode) {
+        background-color: #1e1e1e;
+        color: #e0e0e0;
+    }
+    .card:not(.night_mode):not(.nightMode) .cloze-text {
+        color: #f5f5f5;
+    }
+    .card:not(.night_mode):not(.nightMode) .extra-back {
+        background-color: #262626;
+        color: #999999;
+    }
+}
